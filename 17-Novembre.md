@@ -4,4 +4,3 @@
 * Entrevue ave M. Le Maillot, correspondant électronique (Astrid/Sylvain).
 * Mise au point des solutions envisagées avec M. Reynet, responsable du précédent projet lié d'Electromyogramme sans fil.
 
-### Evènements particuliers
