@@ -1,5 +1,5 @@
 ### Travaux du jour
-* Entretien avec M. Le Chenadec, correspondant Ingénierie Système, pourconnaitre la necessité des différents diagrammes.  
+* Entretien avec M. Le Chenadec, correspondant Ingénierie Système, pour connaître la nécessité des différents diagrammes.  
 * Sophia et Gurvan font le diagramme dynamique.
 * Adeline, Sylvain et Astrid ont commencé le diagramme 3 axes.
 
