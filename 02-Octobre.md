@@ -1,4 +1,4 @@
 ### Travaux du jour
-* Interview de M. Benoit CLEMENT, responsable projet et du kinésithérapeute M. GRIMANDI, client potentiel.
-
+* Rédaction de l'interview.
 ### Evènements particuliers
+* Soutenance de stage pour Alexis REVOL, Gurvan LE BLEIS et Sylvain HUNAULT.
