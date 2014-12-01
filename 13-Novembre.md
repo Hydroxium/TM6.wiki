@@ -3,5 +3,5 @@
 * Sophia et Gurvan font le diagramme dynamique.
 * Adeline, Sylvain et Astrid ont commencé le diagramme 3 axes.
 
-### Evènements particuliers
+### Évènements particuliers
 * Dernière séance d'atelier GitHub / LaTeX pour Alexis.
