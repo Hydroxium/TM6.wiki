@@ -3,4 +3,4 @@
 
 ### Évènements particuliers
 
-* Absences d'Alexis etde Sophia.
+* Absences d'Alexis et de Sophia.
