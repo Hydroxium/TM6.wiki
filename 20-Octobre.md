@@ -1,4 +1,2 @@
-### Travaux du jour
-
-
 ### Evènements particuliers
+* Suite des ateliers techniques.
