@@ -1,5 +1,7 @@
 ### Travaux du jour
-* Rédaction de l'interview.
+
+* Recherche des différents capteurs existants pour préparer l'état de l'art.
+* Rencontre avec M. LE CHENADEC, correspondant Ingénierie Système.
+* Rencontre avec M. LAGADEC, correspondant Programmation.
 
 ### Evènements particuliers
-* Soutenance de stage pour Alexis REVOL, Gurvan LE BLEIS et Sylvain HUNAULT.
