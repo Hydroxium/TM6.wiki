@@ -1,3 +1,3 @@
 ### Travaux du jour
 * Rassemblement des exigences exprimées précédemment.
-* Rencontre avec M. LE MAILLOT, corespondant électronique. 
+* Rencontre avec M. LE MAILLOT, correspondant électronique. 
