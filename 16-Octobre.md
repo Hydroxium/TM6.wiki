@@ -1,3 +1,2 @@
-### Travaux du jour
-
 ### Evènements particuliers
+* Demie-journée internationale de l'école, banalisée pour l'évènement.
