@@ -3,4 +3,4 @@
 * Évaluation des composants électroniques à notre disposition au club robotique de l'école.
 
 ### Évènements particuliers
-* Auto-évalutation de groupe (H3).
+* Auto-évaluation de groupe (H3).
