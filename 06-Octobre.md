@@ -3,4 +3,4 @@
 
 ### Evènements particuliers
 * Soutenance de stage pour Adeline CAUVET et Astrid BERANGER-FENOUILLET.
-* Absences de Sylvain HUNAULT et Sophia REZENDE LAIGNIER.
+* Absences de Sophia REZENDE LAIGNIER et Sylvain HUNAULT.
