@@ -1,6 +1,6 @@
 ### Travaux du jour
 * Poursuite des recherches bibliographiques.
 
-### Evènements particuliers
+### Évènements particuliers
 
-* Absences d'Alexis Revo etde Sophia Rezende Laignier.
+* Absences d'Alexis etde Sophia.
