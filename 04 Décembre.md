@@ -3,4 +3,4 @@
 * Répartition des tâches
 * Début de mise en forme du rapport
 
-### Évènements particuliers
+
