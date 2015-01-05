@@ -27,6 +27,6 @@ Ici nous tenons plus ou moins à jour le journal de nos activités quotidiennes.
 + Séance du jeudi [[04 Décembre]]
 + Séance du jeudi [[11 Décembre]]
 + Séance du lundi [[15 Décembre]]
-
++ Séance du jeudi [[18 Décembre]]
 
 
