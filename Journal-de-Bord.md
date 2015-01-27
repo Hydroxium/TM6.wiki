@@ -30,4 +30,4 @@ Ici nous tenons plus ou moins à jour le journal de nos activités quotidiennes.
 + Séance du jeudi [[18 Décembre]]
 + Séance du lundi [[05 Janvier]]
 + Séance du jeudi [[08 Janvier]]
-
++ Séance du lundi [[12 Janvier]]
