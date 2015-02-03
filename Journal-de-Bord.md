@@ -33,3 +33,4 @@ Ici nous tenons plus ou moins à jour le journal de nos activités quotidiennes.
 + Séance du lundi [[12 janvier]]
 + Séance du jeudi [[15 janvier]]
 + Séance du mardi [[27 janvier]]
++ Séance du mardi [[03 février]]
