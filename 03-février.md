@@ -1,14 +1,18 @@
 ### Travaux du jour
 
-* Récupération de la caméra personnelle radio-commandée. Prise en main.
-* Plan de routage des cartes électroniques pour la mesure de la Sp02 et de l'E.M.G.
-* Envoi au professeur du plan de validation fonctionnelle.
-* Planification des tâches de traitement d'image.
+* Préparation de la réunion avec l'encadrant.
+* M. Clement, notre responsable projet nous a fait part de ses remarques sur le compte-rendu d'avancement du semestre précédent.
+* Rédaction du compte rendu de cette réunion par Astrid.
+* Sylvain et Gurvan ont ensuite amélioré le rapport du premier semestre en tenant compte des avis de M. Clément.
+* Adeline a retravaillé le plan pour la validation fonctionnelle pour qu'il est la forme souhaitée.
+* Implémentation du schéma électrique du module BlueTooth sur Proteus. Les liaisons sont par défaut et non paramétrées.
+* Relecture du compte-rendu.
 
 ### Évènements particuliers
 
-* Deux H de cours de gestion des coûts.
-* Répétition cérémonie militaire du fanion.
+* Absence d'Alexis en matinée
+* Absence de Sophia 
+
 
 
 
