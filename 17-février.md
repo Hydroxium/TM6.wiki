@@ -1,6 +1,8 @@
-Reprise du rapport Adeline, Alexis, Astrid
-Recherche de references, Astrid/Alexis
-Fin de la validation fonctionnelle, modification de sa partie, un peu de routage avec Sylvain // Adeline
-Relecture du compte rendus de reunion pour envoie (tardif), protheus (routage)// Sylvain
-Recherche routage EMG//Gurvan 
-Routage // Alexis
+### Travaux du jour
+* Rédaction et relecture du rapport.
+* Recherche de références supplémentaires sur certains points de la bibliographie.
+* Modification du Plan de validation fonctionnelle.
+* Travail sur le routage des cartes électroniques de capteur SpO2 et EMG avec l'aide de M. Le Maillot.
+
+### Évènements particuliers
+* Absence Sophia matin.
