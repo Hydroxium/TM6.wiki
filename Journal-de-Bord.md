@@ -36,3 +36,4 @@ Ici nous tenons plus ou moins à jour le journal de nos activités quotidiennes.
 + Séance du mardi [[03 février]]
 + Séance du mardi [[17 février]]
 + Séance du mardi [[24 février]]
++ Séance du mardi [[03 mars]]
