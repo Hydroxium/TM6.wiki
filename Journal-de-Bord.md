@@ -40,3 +40,7 @@ Ici nous tenons plus ou moins à jour le journal de nos activités quotidiennes.
 + Séance du mardi [[10 mars]]
 + Séance du mardi [[17 mars]]
 + Séance du mardi [[24 mars]]
++ Séance du mardi [[31 mars]]
++ Séance du mardi [[07 avril]]
++ Séance du mardi [[21 avril]]
++ Séance du mardi [[28 avril]]
