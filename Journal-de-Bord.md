@@ -46,3 +46,5 @@ Ici nous tenons plus ou moins à jour le journal de nos activités quotidiennes.
 + Séance du mardi [[28 avril]]
 + Séance du mardi [[05 mai]]
 + Séance du mardi [[12 mai]]
++ Séance du mardi [[19 mai]]
++ Séance du mardi [[26 mai]]
